@@ -8,6 +8,14 @@ Releases are cut automatically by `release-please` on merge to `main`,
 driven by Conventional Commit prefixes (`feat:` → minor, `fix:`/`docs:`/`chore:` → patch,
 `feat!:` or `BREAKING CHANGE:` footer → major).
 
+## [0.1.3](https://github.com/devotica-labs/terraform-aws-alb/compare/v0.1.2...v0.1.3) (2026-12-15)
+
+
+### Bug Fixes
+
+* **alb:** replace real account ID in README and example ([ef40070](https://github.com/devotica-labs/terraform-aws-alb/commit/ef40070e7b1542ce206f05cfe0b65c7824d9bbbc))
+* **alb:** replace real account ID in README and example ([7e7ae2b](https://github.com/devotica-labs/terraform-aws-alb/commit/7e7ae2b1315f3ccd583d3ab3a9ce6f3bcfa4987f))
+
 ## [0.1.2](https://github.com/devotica-labs/terraform-aws-alb/compare/v0.1.1...v0.1.2) (2026-06-24)
 
 
