@@ -43,7 +43,7 @@ module "alb" {
   xff_header_processing_mode = "append"
 
   # Access logs to the data bucket from terraform-aws-s3.
-  access_logs_bucket = "devotica-prod-911526871324-data"
+  access_logs_bucket = "example-prod-111122223333-alb-logs"
   access_logs_prefix = "alb-access-logs/devotica-prod-edge"
 
   target_groups = {
